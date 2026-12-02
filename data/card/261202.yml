@@ -1,0 +1,160 @@
+about:
+  description: "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps."
+  license: GPL-3.0
+  homepage: https://mole.fit
+  head: 1e2d452
+  archived: false
+  latestVersion: "V1.75.0"
+  latestRelease: "V1.75.0"
+  latestPrerelease: "v1.30.0-windows"
+  collectedAt: 2026-12-02T23:58:39Z
+timeline:
+  created: 2025-09-23
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-27
+  lastRelease: 2026-11-27
+  lastPrerelease: 2026-08-16
+popularity:
+  star: 76958
+  watcher: 155
+  fork: 2786
+  release: 113
+  contributor: 187
+  pullRequest: 851
+  issue: 1283
+language:
+  Shell: 6356475
+  Go: 1006198
+  Python: 185962
+  Nix: 6795
+  JavaScript: 2274
+  Makefile: 2235
+totalBytes: 7559939
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 23
+    mergedPR: 145
+    openPR: 2
+    closedIssue: 122
+    openIssue: 6
+    commit: 445
+  last60d:
+    since: 2026-10-03
+    release: 46
+    mergedPR: 234
+    openPR: 2
+    closedIssue: 239
+    openIssue: 6
+    commit: 1136
+  last90d:
+    since: 2026-09-03
+    release: 50
+    mergedPR: 287
+    openPR: 2
+    closedIssue: 335
+    openIssue: 6
+    commit: 1399
+  last180d:
+    since: 2026-06-05
+    release: 68
+    mergedPR: 390
+    openPR: 2
+    closedIssue: 622
+    openIssue: 6
+    commit: 2002
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 635
+    openPR: 2
+    closedIssue: 1192
+    openIssue: 6
+    commit: 3625
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 648
+    openPR: 2
+    closedIssue: 1277
+    openIssue: 6
+    commit: 4524
+total:
+  release: 113
+  mergedPR: 652
+  openPR: 2
+  closedIssue: 1277
+  openIssue: 6
+  commit: 4524
+---
+path: /home/runner/.x-repo/github.com/tw93/Mole
+collectedAt: 2026-12-02T23:59:12Z
+loc:
+  Sh:
+    code: 51672
+    comments: 8250
+    blanks: 5362
+    files: 71
+  Go:
+    code: 28164
+    comments: 1716
+    blanks: 3061
+    files: 86
+  Python:
+    code: 3779
+    comments: 174
+    blanks: 489
+    files: 23
+  Svg:
+    code: 2060
+    comments: 1
+    blanks: 0
+    files: 1
+  Bash:
+    code: 476
+    comments: 111
+    blanks: 67
+    files: 4
+  Nix:
+    code: 233
+    comments: 9
+    blanks: 13
+    files: 4
+  Json:
+    code: 95
+    comments: 0
+    blanks: 0
+    files: 5
+  JavaScript:
+    code: 58
+    comments: 9
+    blanks: 7
+    files: 1
+  Makefile:
+    code: 47
+    comments: 10
+    blanks: 17
+    files: 1
+  Yaml:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 5998
+    blanks: 2374
+    files: 28
+  Text:
+    code: 0
+    comments: 148
+    blanks: 22
+    files: 2
+total:
+  code: 87165
+  comments: 16443
+  blanks: 11444
+  files: 227
+---
+
+---
