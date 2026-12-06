@@ -14,14 +14,14 @@ x install Mole
 
 ## Code insight
 
-Total: **88,863** lines of code across **188** files in the top 5 languages.
+Total: **89,576** lines of code across **188** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 52,463 | 8,363 | 5,409 | 71 |
-| Go | 29,394 | 1,749 | 3,157 | 88 |
+| Sh | 52,890 | 8,477 | 5,433 | 71 |
+| Go | 29,647 | 1,769 | 3,182 | 88 |
 | Python | 4,034 | 177 | 525 | 24 |
-| Svg | 2,060 | 1 | 0 | 1 |
+| Svg | 2,093 | 1 | 0 | 1 |
 | Bash | 476 | 111 | 67 | 4 |
 
 ## Source
@@ -32,40 +32,40 @@ Total: **88,863** lines of code across **188** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `V1.75.0` (2026-11-27)
-- **Last commit**: 2026-12-05
+- **Latest**: `V1.76.0` (2026-12-05)
+- **Last commit**: 2026-12-06
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 77,212 · **Forks**: 2,803 · **Open issues**: 1,295 · **Contributors**: 187
+- **Stars**: 77,319 · **Forks**: 2,811 · **Open issues**: 1,296 · **Contributors**: 190
 
 ## Totals (cumulative)
 
-- **Releases**: 113 · **Merged PRs**: 681 · **Open PRs**: 0 · **Closed issues**: 1294 · **Open issues**: 1 · **Commits**: 4573
+- **Releases**: 116 · **Merged PRs**: 696 · **Open PRs**: 2 · **Closed issues**: 1296 · **Open issues**: 0 · **Commits**: 4610
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 16 | 170 | 0 | 126 | 1 | 494 |
-| last60d | 2026-10-06 | 44 | 250 | 0 | 249 | 1 | 1185 |
-| 90d | 2026-09-06 | 50 | 309 | 0 | 342 | 1 | 1448 |
-| last180d | 2026-06-08 | 68 | 414 | 0 | 628 | 1 | 2051 |
-| 360d | 2025-12-10 | 100 | 664 | 0 | 1205 | 1 | 3674 |
-| last720d | 2024-12-15 | 100 | 677 | 0 | 1294 | 1 | 4573 |
+| 30d | 2026-11-06 | 19 | 181 | 2 | 125 | 0 | 0 |
+| last60d | 2026-10-07 | 47 | 264 | 2 | 245 | 0 | 0 |
+| 90d | 2026-09-07 | 53 | 322 | 2 | 340 | 0 | 0 |
+| last180d | 2026-06-09 | 70 | 428 | 2 | 623 | 0 | 0 |
+| 360d | 2025-12-11 | 100 | 679 | 2 | 1200 | 0 | 0 |
+| last720d | 2024-12-16 | 100 | 692 | 2 | 1296 | 0 | 4610 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [analyze-darwin-amd64](https://github.com/tw93/Mole/releases/download/V1.75.0/analyze-darwin-amd64) | 4.3 MiB | `native/darwin/x64` |
-| [analyze-darwin-arm64](https://github.com/tw93/Mole/releases/download/V1.75.0/analyze-darwin-arm64) | 4.0 MiB | `native/darwin/arm64` |
-| [binaries-darwin-amd64.tar.gz](https://github.com/tw93/Mole/releases/download/V1.75.0/binaries-darwin-amd64.tar.gz) | 3.4 MiB | `native/darwin/x64` |
-| [binaries-darwin-arm64.tar.gz](https://github.com/tw93/Mole/releases/download/V1.75.0/binaries-darwin-arm64.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
-| [SHA256SUMS](https://github.com/tw93/Mole/releases/download/V1.75.0/SHA256SUMS) | 536 B | `other` |
-| [status-darwin-amd64](https://github.com/tw93/Mole/releases/download/V1.75.0/status-darwin-amd64) | 4.2 MiB | `native/darwin/x64` |
-| [status-darwin-arm64](https://github.com/tw93/Mole/releases/download/V1.75.0/status-darwin-arm64) | 4.1 MiB | `native/darwin/arm64` |
+| [analyze-darwin-amd64](https://github.com/tw93/Mole/releases/download/V1.76.0/analyze-darwin-amd64) | 4.3 MiB | `native/darwin/x64` |
+| [analyze-darwin-arm64](https://github.com/tw93/Mole/releases/download/V1.76.0/analyze-darwin-arm64) | 4.1 MiB | `native/darwin/arm64` |
+| [binaries-darwin-amd64.tar.gz](https://github.com/tw93/Mole/releases/download/V1.76.0/binaries-darwin-amd64.tar.gz) | 3.5 MiB | `native/darwin/x64` |
+| [binaries-darwin-arm64.tar.gz](https://github.com/tw93/Mole/releases/download/V1.76.0/binaries-darwin-arm64.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
+| [SHA256SUMS](https://github.com/tw93/Mole/releases/download/V1.76.0/SHA256SUMS) | 536 B | `other` |
+| [status-darwin-amd64](https://github.com/tw93/Mole/releases/download/V1.76.0/status-darwin-amd64) | 4.4 MiB | `native/darwin/x64` |
+| [status-darwin-arm64](https://github.com/tw93/Mole/releases/download/V1.76.0/status-darwin-arm64) | 4.2 MiB | `native/darwin/arm64` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for Mole lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:27:42Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:39:03Z._
