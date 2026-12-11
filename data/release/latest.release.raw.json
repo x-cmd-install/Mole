@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4535728,
       "digest": "sha256:20bc8fa0bd9323f6440a693710a1d104c778b9c213d1c1258da38086b03dccb2",
-      "download_count": 1146,
+      "download_count": 1310,
       "created_at": "2026-12-05T10:17:44Z",
       "updated_at": "2026-12-05T10:17:44Z",
       "browser_download_url": "https://github.com/tw93/Mole/releases/download/V1.76.0/analyze-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4282258,
       "digest": "sha256:749f0da83dab6a630e331ef94e6d666d14c05de0ffbc13a9e7f4ea35afc02024",
-      "download_count": 3462,
+      "download_count": 3927,
       "created_at": "2026-12-05T10:17:44Z",
       "updated_at": "2026-12-05T10:17:44Z",
       "browser_download_url": "https://github.com/tw93/Mole/releases/download/V1.76.0/analyze-darwin-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3641922,
       "digest": "sha256:7293e60b9ea83fc5ddf3fb8085d875e6ab667c1ffd43565ca129c83a4f7aaeec",
-      "download_count": 165,
+      "download_count": 218,
       "created_at": "2026-12-05T10:17:44Z",
       "updated_at": "2026-12-05T10:17:44Z",
       "browser_download_url": "https://github.com/tw93/Mole/releases/download/V1.76.0/binaries-darwin-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3396317,
       "digest": "sha256:0f4c3c56ba2ecdcfdcd8f8ab8d8497ab90096223b699b2d6989995b7830ca925",
-      "download_count": 472,
+      "download_count": 566,
       "created_at": "2026-12-05T10:17:44Z",
       "updated_at": "2026-12-05T10:17:44Z",
       "browser_download_url": "https://github.com/tw93/Mole/releases/download/V1.76.0/binaries-darwin-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 536,
       "digest": "sha256:cf3f695f0be5c214140f62e505db926c3b68154c49208015939dd6716b408bcd",
-      "download_count": 4271,
+      "download_count": 4833,
       "created_at": "2026-12-05T10:17:44Z",
       "updated_at": "2026-12-05T10:17:44Z",
       "browser_download_url": "https://github.com/tw93/Mole/releases/download/V1.76.0/SHA256SUMS"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4579776,
       "digest": "sha256:8756638bfa41edcc47edb5242c1f9a870ee87c18642693885285aa1956761507",
-      "download_count": 994,
+      "download_count": 1117,
       "created_at": "2026-12-05T10:17:44Z",
       "updated_at": "2026-12-05T10:17:44Z",
       "browser_download_url": "https://github.com/tw93/Mole/releases/download/V1.76.0/status-darwin-amd64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4419346,
       "digest": "sha256:d1115c2d94c33f4b9e6cb3b7e3e8dbbe419066c68f6756f15e8b1f79fd1eb1d1",
-      "download_count": 3265,
+      "download_count": 3700,
       "created_at": "2026-12-05T10:17:44Z",
       "updated_at": "2026-12-05T10:17:44Z",
       "browser_download_url": "https://github.com/tw93/Mole/releases/download/V1.76.0/status-darwin-arm64"
