@@ -14,14 +14,14 @@ x install Mole
 
 ## Code insight
 
-Total: **106,339** lines of code across **235** files in the top 5 languages.
+Total: **107,072** lines of code across **235** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 57,574 | 9,188 | 5,710 | 71 |
-| Go | 40,210 | 2,407 | 4,007 | 121 |
-| Python | 5,219 | 203 | 712 | 37 |
-| Svg | 2,335 | 1 | 0 | 1 |
+| Sh | 58,026 | 9,379 | 5,732 | 71 |
+| Go | 40,380 | 2,423 | 4,017 | 121 |
+| Python | 5,297 | 226 | 718 | 37 |
+| Svg | 2,368 | 1 | 0 | 1 |
 | Bash | 565 | 132 | 70 | 5 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **106,339** lines of code across **235** files in the top 5 languages.
 ## Release
 
 - **Latest**: `V0.12.0-linux` (2026-12-27)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 79,459 · **Forks**: 2,938 · **Open issues**: 1,388 · **Contributors**: 212
+- **Stars**: 79,530 · **Forks**: 2,941 · **Open issues**: 1,392 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 121 · **Merged PRs**: 1123 · **Open PRs**: 18 · **Closed issues**: 1385 · **Open issues**: 3 · **Commits**: 5089
+- **Releases**: 121 · **Merged PRs**: 1146 · **Open PRs**: 15 · **Closed issues**: 1387 · **Open issues**: 5 · **Commits**: 5124
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 8 | 488 | 18 | 117 | 3 | 544 |
-| last60d | 2026-10-31 | 34 | 625 | 18 | 237 | 3 | 1051 |
-| 90d | 2026-10-01 | 54 | 712 | 18 | 352 | 3 | 1757 |
-| last180d | 2026-07-03 | 71 | 845 | 18 | 639 | 3 | 2468 |
-| 360d | 2026-01-04 | 100 | 1080 | 18 | 1203 | 3 | 3732 |
-| last720d | 2025-01-09 | 100 | 1123 | 18 | 1385 | 3 | 5089 |
+| 30d | 2026-12-01 | 8 | 506 | 15 | 113 | 5 | 579 |
+| last60d | 2026-11-01 | 32 | 646 | 15 | 235 | 5 | 1086 |
+| 90d | 2026-10-02 | 54 | 732 | 15 | 351 | 5 | 1792 |
+| last180d | 2026-07-04 | 71 | 868 | 15 | 640 | 5 | 2503 |
+| 360d | 2026-01-05 | 100 | 1100 | 15 | 1199 | 5 | 3767 |
+| last720d | 2025-01-10 | 100 | 1146 | 15 | 1387 | 5 | 5124 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for Mole lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:17:59Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:14:37Z._
