@@ -14,12 +14,12 @@ x install Mole
 
 ## Code insight
 
-Total: **107,072** lines of code across **235** files in the top 5 languages.
+Total: **107,531** lines of code across **235** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 58,026 | 9,379 | 5,732 | 71 |
-| Go | 40,380 | 2,423 | 4,017 | 121 |
+| Sh | 58,452 | 9,423 | 5,749 | 71 |
+| Go | 40,413 | 2,427 | 4,019 | 121 |
 | Python | 5,297 | 226 | 718 | 37 |
 | Svg | 2,368 | 1 | 0 | 1 |
 | Bash | 565 | 132 | 70 | 5 |
@@ -38,22 +38,22 @@ Total: **107,072** lines of code across **235** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 79,530 · **Forks**: 2,941 · **Open issues**: 1,392 · **Contributors**: 215
+- **Stars**: 79,585 · **Forks**: 2,942 · **Open issues**: 1,398 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 121 · **Merged PRs**: 1146 · **Open PRs**: 15 · **Closed issues**: 1387 · **Open issues**: 5 · **Commits**: 5124
+- **Releases**: 121 · **Merged PRs**: 1158 · **Open PRs**: 13 · **Closed issues**: 1393 · **Open issues**: 5 · **Commits**: 5140
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 8 | 506 | 15 | 113 | 5 | 579 |
-| last60d | 2026-11-01 | 32 | 646 | 15 | 235 | 5 | 1086 |
-| 90d | 2026-10-02 | 54 | 732 | 15 | 351 | 5 | 1792 |
-| last180d | 2026-07-04 | 71 | 868 | 15 | 640 | 5 | 2503 |
-| 360d | 2026-01-05 | 100 | 1100 | 15 | 1199 | 5 | 3767 |
-| last720d | 2025-01-10 | 100 | 1146 | 15 | 1387 | 5 | 5124 |
+| 30d | 2026-12-02 | 8 | 502 | 13 | 110 | 5 | 595 |
+| last60d | 2026-11-02 | 31 | 653 | 13 | 238 | 5 | 1102 |
+| 90d | 2026-10-03 | 54 | 742 | 13 | 355 | 5 | 1808 |
+| last180d | 2026-07-05 | 70 | 880 | 13 | 642 | 5 | 2519 |
+| 360d | 2026-01-06 | 100 | 1110 | 13 | 1205 | 5 | 3783 |
+| last720d | 2025-01-11 | 100 | 1158 | 13 | 1393 | 5 | 5140 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for Mole lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:14:37Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:31:58Z._
